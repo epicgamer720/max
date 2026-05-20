@@ -2,7 +2,7 @@
 
 Webcam-based squat counter using MediaPipe Pose (Tasks API) + OpenCV.
 
-> Originally planned around CMU OpenPose via `cv2.dnn`, but the CMU weights server is offline. Switched to MediaPipe Pose, which ships a 6 MB `.task` model from Google's storage.
+Switched to MediaPipe Pose
 
 ## Setup
 
